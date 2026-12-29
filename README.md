@@ -241,7 +241,7 @@ docker build -t opencode-container .
 docker build --build-arg USER_UID=$(id -u) --build-arg USER_GID=$(id -g) -t opencode-container .
 
 # With version tag
-docker build --build-arg USER_UID=$(id -u) --build-arg USER_GID=$(id -g) -t opencode-container:2.0.9 .
+docker build --build-arg USER_UID=$(id -u) --build-arg USER_GID=$(id -g) -t opencode-container:2.7.0 .
 ```
 
 `make build` does this for you with whichever engine is installed (override with `ENGINE=docker` or `ENGINE=podman`).
